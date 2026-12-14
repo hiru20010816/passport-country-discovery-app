@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Passport",
+    "slug": "passport-discovery",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": { "backgroundColor": "#F5F7FB" },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.student.passport" },
+    "android": { "package": "com.student.passport", "permissions": [] },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Passport to use a photo from your library as your profile picture.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+import React from 'react';
+import { View, Text, ActivityIndicator, Pressable, StyleSheet } from 'react-native';
+import { Feather } from '@expo/vector-icons';
+import { colors, radius, spacing } from '../theme/tokens';
+export function LoadingState() { return <View style={styles.wrap}><ActivityIndicator size="large" color={colors.blue} /><Text style={styles.text}>Loading countries...</Text></View>; }
+export function MessageState({ title, detail, action }: { title: string; detail: string; action?: () => void }) { return <View style={styles.wrap}><Feather name="alert-circle" size={30} color={colors.muted} /><Text style={styles.title}>{title}</Text><Text style={styles.text}>{detail}</Text>{action && <Pressable accessibilityRole="button" onPress={action} style={styles.button}><Feather name="refresh-cw" size={15} color={colors.background} /><Text style={styles.buttonText}>Try again</Text></Pressable>}</View>; }
+const styles = StyleSheet.create({ wrap: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: spacing.xl, backgroundColor: colors.background }, title: { fontSize: 19, fontWeight: '700', color: colors.text, textAlign: 'center', marginTop: spacing.md }, text: { fontSize: 14, color: colors.muted, textAlign: 'center', marginTop: spacing.sm, lineHeight: 21 }, button: { minHeight: 48, marginTop: spacing.lg, backgroundColor: colors.blue, paddingHorizontal: spacing.lg, borderRadius: radius.md, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: spacing.sm }, buttonText: { color: colors.background, fontWeight: '700' } });

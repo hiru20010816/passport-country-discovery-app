@@ -1,0 +1,1 @@
+Capture the five genuine screenshots required by the assignment and add them here: login.png, home.png, details.png, favourites.png and smart-search.png. Do not use mockups in place of real app screenshots.
